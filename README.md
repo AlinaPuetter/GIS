@@ -39,6 +39,7 @@ Hier sollten wir in Bezug auf Kirchen Berlins eine eigene Datenbank erstellen. D
 ![enter image description here](Berlin1833_Aufgabe3_4.png)
 
 ## Einheit 3: Standortanalyse
+### Uniprojekt
 ### Kurzbeschreibung:
 Mit gegebenen Daten haben wir eine Standortanalyse vorgenommen. Hierbei sollten wir einen geeigneten Ort für ein weiteres Klärwerk finden. Dafür wurden im Vorhinein sieben Kriterien bestimmt, um einerseits die Wahl einzugrenzen, aber andererseits auch, um einen geeigneten Ort zu finden. Beispielsweise konnten hier natürlich keine Naturschutzgebiete oder Wohngebiete dafür genutzt werden.
 
@@ -55,3 +56,14 @@ Mit gegebenen Daten haben wir eine Standortanalyse vorgenommen. Hierbei sollten 
 ![enter image description here](Bild_Berlingroß.png)
 #### Berlin herangezoomt
 ![enter image description here](Bild_Berlingezoomt.png)
+
+### Heimprojekt:
+### Kurzbeschreibung:
+Für ein Jugendzentrum sollte hier eine Standortanalyse stattfinden. In einer weitläufigen Stadt wie Berlin kann sich manch einer verloren fühlen. Insbesondere Jugendliche, die gerne auch mal außerhalb der Schule oder des Zuhauses Zeit verbringen wollen: an einem Ort, wo mehr Freizeit und Freundschaften im Fokus stehen.
+
+### Die ausgearbeiteten Kriterien wären:
+- in Berlin
+- mind. 500m von Busstationen entfernt
+- max. 1000m von Wohngebieten entfernt
+- max. 500m von Schulen entfernt
+- nicht im Wasser
